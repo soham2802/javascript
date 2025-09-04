@@ -1,0 +1,52 @@
+.main{
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+.container {
+  width: 600px;
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 30px;
+  padding: 20px;
+}
+
+.m1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.m1 h2 {
+  margin: 0;
+}
+
+.m2 .box {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.m2 p {
+  width: 180px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.m2 input{
+  flex: 1;
+  padding: 6px;
+  border: 1px solid #ccc;
+}
+
+.btn {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.btn input{
+  padding: 8px 16px;
+  border: 1px solid #333;
+  background: #eee;
+  cursor: pointer;
+}

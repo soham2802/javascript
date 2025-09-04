@@ -1,0 +1,93 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #222;
+  margin-bottom: 15px;
+}
+.s1{
+  font-size: 18px;
+  background-color: bisque;
+  font-weight: bold;
+}
+
+.s2, .s3{
+   font-size: 16px;
+   width: 100px !important;
+  background-color: bisque;
+  font-weight: bold;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+}
+
+th {
+  background: azure;
+}
+
+button {
+  padding: 6px 12px;
+  margin: 3px;
+  cursor: pointer;
+  border: none;
+  border-radius: 4px;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.form-content {
+  background: #fff;
+  max-width: 400px;
+  margin: 80px auto;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.form-content h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: darkkhaki;
+}
+
+.form-content label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.form-content input,
+.form-content select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.form-content button {
+  margin-top: 15px;
+}
+
+.close-btn {
+  float: right;
+  cursor: pointer;
+  font-size: 20px;
+  color: red;
+}
